@@ -1,97 +1,83 @@
 # Product Management System
 
-A modern, responsive product management application built with React.
+A modern, responsive **Product Management Dashboard** built with **React** and **Tailwind CSS**, designed to demonstrate strong frontend fundamentals, clean UI/UX, and real-world product management features.
 
-## Features
+This project was developed as part of a **Frontend Assignment for Grey Scientific Labs**.
 
-✅ **Product List Display**
-- Grid View (Card Layout)
-- List View (Table Layout)
-- Toggle between views seamlessly
+---
 
-✅ **Real-time Search**
-- Search products by name
-- 500ms debounce implementation
-- Instant results
+## ✨ Project Overview
 
-✅ **Add & Edit Products**
-- Complete form validation
-- Required fields: Name, Price, Category
-- Optional fields: Stock, Description
-- Real-time error messages
+The Product Management System allows users to manage products efficiently through an intuitive and visually appealing interface.  
+It supports multiple product views, real-time search with debounce, and product creation and editing with validation — all implemented **without any backend or API integration**.
 
-✅ **Pagination**
-- 6 items per page
-- Easy navigation controls
-- Page number indicators
+The primary goal of this project is to showcase:
+- Component-based architecture
+- State management using React hooks
+- Clean UI/UX practices
+- Maintainable and scalable frontend code
 
-✅ **Modern UI/UX**
-- Beautiful gradient design
-- Fully responsive
-- Smooth animations
-- Professional color scheme
+---
 
-## Installation & Setup
+## 🚀 Features
+
+### 📦 Product List Display
+- **Card View (Grid Layout)** with product images for visual browsing
+- **Table View (List Layout)** for structured data presentation
+- Seamless toggle between Card and Table views
+
+### 🔍 Real-time Search
+- Search products by product name
+- **500ms debounce** for optimized performance
+- Instant filtering of results
+
+### ➕ Add & ✏️ Edit Products
+- User-friendly product form
+- Required fields:
+  - Name
+  - Price
+  - Category
+- Optional fields:
+  - Stock
+  - Description
+- Inline form validation with clear error messages
+- All product data managed **in-memory**
+
+### 📄 Product Listing
+- Displays all available products in a single view
+- Clean grid and table layouts for easy browsing
+- Optimized for small-to-medium product datasets
+
+### 🎨 Modern UI / UX
+- Clean gradient-based layout
+- Responsive design (desktop, tablet, mobile)
+- Card-based UI with consistent image dimensions
+- Professional color scheme and typography
+- Smooth hover and interaction effects
+
+---
+
+## 🛠️ Technologies Used
+
+- **React 18**
+- **Tailwind CSS**
+- **Lucide React** (icons)
+- **JavaScript (ES6+)**
+- HTML5 & CSS3
+
+---
+
+## 📁 Installation & Setup
 
 ### Prerequisites
 - Node.js (v14 or higher)
 - npm or yarn
 
-### Steps
+---
 
-1. **Create Project**
+### 🔧 Setup Instructions
+
+1. **Create the React Project**
 ```bash
-   npx create-react-app product-management-system
-   cd product-management-system
-```
-
-2. **Install Dependencies**
-```bash
-   npm install lucide-react
-```
-
-3. **Replace Files**
-   - Replace `src/App.jsx` with the provided code
-   - Replace `src/index.css` with the provided code
-   - Update `package.json` if needed
-
-4. **Run Development Server**
-```bash
-   npm start
-```
-   The app will open at `http://localhost:3000`
-
-5. **Build for Production**
-```bash
-   npm run build
-```
-
-## Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. Push code to GitHub
-2. Go to [Vercel](https://vercel.com)
-3. Import your repository
-4. Click "Deploy"
-
-### Deploy to Netlify
-
-1. Build the project: `npm run build`
-2. Go to [Netlify](https://netlify.com)
-3. Drag and drop the `build` folder
-
-## Technologies Used
-
-- React 18
-- Lucide React (Icons)
-- Tailwind CSS
-- Modern JavaScript (ES6+)
-
-## Author
-
-Created for Grey Scientific Labs Interview Assignment
-
-## License
-
-MIT
+npx create-react-app product-management-system
+cd product-management-system
